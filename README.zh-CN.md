@@ -1,6 +1,6 @@
 # C60 Studio · 磁带设计器
 
-[English](README.md) · [素材许可](LICENSE-ASSETS.md) · [设计文件格式](docs/design-format.md)
+**[在线使用](https://c60-studio.iwebsite.workers.dev/)** · [收藏展厅](https://c60-studio.iwebsite.workers.dev/editions) · [English](README.md) · [素材许可](LICENSE-ASSETS.md) · [设计文件格式](docs/design-format.md)
 
 一个完全在浏览器运行的 1:1 Compact Cassette 设计工作室。它不只是模型查看器：支持 138 个零件、26 项 PBR 表面参数、12 种材质预设、六款原创收藏设计、分解与单件检视、独立 A/B 贴纸绘制、作品库、撤销重做、JSON 与 GLB 导出。
 

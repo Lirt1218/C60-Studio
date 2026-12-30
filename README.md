@@ -1,6 +1,6 @@
 # C60 Studio
 
-[简体中文](README.zh-CN.md) · [Asset license](LICENSE-ASSETS.md) · [Design format](docs/design-format.md)
+**[Launch C60 Studio](https://c60-studio.iwebsite.workers.dev/)** · [Gallery](https://c60-studio.iwebsite.workers.dev/editions) · [简体中文](README.zh-CN.md) · [Asset license](LICENSE-ASSETS.md) · [Design format](docs/design-format.md)
 
 **A browser-based, 1:1 compact cassette design studio.** Create a digital collectible, customize every mechanical part, draw your own labels and export a real glTF model. No account, backend, dependency installation or tracking is required to use the editor.
 
