@@ -1,0 +1,100 @@
+{
+  "width": 100.4,
+  "height": 63.8,
+  "body_t": 8.7,
+  "head_t": 12.1,
+  "corner_r": 3.0,
+  "spindle_spacing": 42.5,
+  "datum_X_from_bottom": 6.9,
+  "hub_center_from_X": 27.9,
+  "spindle_access_d": 11.1,
+  "hub_bore_d": 10.2,
+  "hub_spline_tip_d": 7.9,
+  "hub_core_d": 21.4,
+  "tape_width": 3.81,
+  "tape_thickness": 0.018,
+  "tape_length_m": 90.0,
+  "screw_positions": [
+    [
+      -45.5,
+      27.0
+    ],
+    [
+      45.5,
+      27.0
+    ],
+    [
+      -45.5,
+      -18.5
+    ],
+    [
+      45.5,
+      -18.5
+    ],
+    [
+      0.0,
+      -16.5
+    ]
+  ],
+  "head_toe_w": 68.0,
+  "head_opening_center_w": 14.2,
+  "head_opening_span": 67.0,
+  "head_window_h": 6.4,
+  "locating_hole_spacing": 48.0,
+  "locating_hole_d": 4.6,
+  "capstan_center_spacing": 28.0,
+  "top_notch_outer_span": 86.4,
+  "top_notch_inner_span": 74.4,
+  "nominal_tape_position": 0.32,
+  "label_outer_mm": [
+    86.0,
+    40.5
+  ],
+  "label_window_mm": [
+    60.0,
+    16.0
+  ],
+  "label_window_radius_mm": 8.0,
+  "label_window_center_y_mm": 2.9,
+  "hub_center_y": 2.8999999999999986,
+  "tape_pack_supply_radius": 21.567108536381593,
+  "tape_pack_takeup_radius": 16.718308676348723,
+  "measured_shell_bounds_mm": [
+    100.4,
+    63.8,
+    12.1
+  ],
+  "measured_model_bounds_mm": [
+    100.4,
+    63.8,
+    12.1
+  ],
+  "verification": {
+    "normative": {
+      "width": "100.4±0.3 mm",
+      "height": "63.8±0.3 mm",
+      "body_thickness": "8.7±0.2 mm",
+      "head_entry_thickness": "12.1±0.2 mm",
+      "corner_radius": "3±0.5 mm",
+      "reel_pitch": "42.5 mm basic",
+      "locating_hole_pitch": "48 mm basic",
+      "capstan_pitch": "28±0.15 mm",
+      "tape_width": "3.81 mm",
+      "head_center_window": "14.2±0.3 mm",
+      "head_full_window_span": "67.0±0.3 mm",
+      "head_area_width": "68±0.5 mm",
+      "top_notch_outer_span": "86.4±0.6 mm",
+      "inner_span": "74.4±0.6 mm"
+    },
+    "derived": "Hub center vertical position derived from base datum + 27.9. Reel pack radii calculated from 90 m tape, nominal 18 µm, area conservation. Head openings positions from Fig. 1, shape subdivisions inferred.",
+    "styling_not_normative": "Screw arrangement, internal posts/ribs, material optical values, artwork, label shape, guide roller diameter and location (visual/technical drawing reference), shell wall thickness, micro-bevels, spring shape and winding ring LOD are representative. This visual 3D asset is not certified manufacturing CAD.",
+    "sources": [
+      "references/GOST-20492-87.pdf, pp. 3–4 (PDF), Fig. 1 and amendment 2 p. 44",
+      "https://patents.google.com/patent/US4427166A/en, Fig. 1",
+      "https://walldye.com/cassette, illustrative roller/pin positioning cross-reference",
+      "https://webstore.iec.ch/en/publication/728, standard identity",
+      "https://www.nationalaudiocompany.com/wp-content/uploads/2022/04/NAC_CL12_12-UP_SheetLabel_Template.pdf, rounded capsule window reference",
+      "https://tapeline.info/v2/cassette-label-printing.html, 60 x 16 mm cutout reference; exterior sized to this modeled shell"
+    ]
+  }
+}

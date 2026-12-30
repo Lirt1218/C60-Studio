@@ -1,0 +1,101 @@
+[
+  {
+    "id": "prism",
+    "name": "PRISMATIC / 光谱",
+    "style": "极繁主义 · 虹彩光学塑料",
+    "desc": "真正的彩虹机械：双色虹彩壳、渐变印刷、每颗螺丝与卷轴异色。",
+    "colors": [
+      "#ff3167",
+      "#ff7533",
+      "#ffd442",
+      "#66ec74",
+      "#11ddeb",
+      "#5088ff",
+      "#c968ef"
+    ],
+    "accent": "#f4edfc",
+    "bg": "#16122e",
+    "file": "prism.c60.json",
+    "thumb": "prism-A.png"
+  },
+  {
+    "id": "obsidian",
+    "name": "OBSIDIAN / 黑金",
+    "style": "奢华极简 · 黑曜漆与金属",
+    "desc": "深黑漆面、拉丝金属与少量黄金，所有装饰服务于轮廓。",
+    "colors": [
+      "#202124",
+      "#b9a16b",
+      "#f1d68d",
+      "#393b3c"
+    ],
+    "accent": "#d8bc83",
+    "bg": "#121416",
+    "file": "obsidian.c60.json",
+    "thumb": "obsidian-A.png"
+  },
+  {
+    "id": "ivory",
+    "name": "PORCELAIN / 白瓷",
+    "style": "极简工业 · 珠光白与哑光",
+    "desc": "窄字标、触感白瓷、深灰机械与细小的朱红识别点。",
+    "colors": [
+      "#f2ede5",
+      "#e1dbcd",
+      "#303331",
+      "#b72830"
+    ],
+    "accent": "#b72830",
+    "bg": "#f1ede4",
+    "file": "ivory.c60.json",
+    "thumb": "ivory-A.png"
+  },
+  {
+    "id": "neon",
+    "name": "AFTERIMAGE / 余像",
+    "style": "赛博朋克 · 发光树脂与暗色金属",
+    "desc": "深海蓝透光壳，荧光粉与青色内部机械，UV 感线路图案。",
+    "colors": [
+      "#05f5df",
+      "#ff398f",
+      "#282a72",
+      "#92a8ff"
+    ],
+    "accent": "#00e9da",
+    "bg": "#081529",
+    "file": "neon.c60.json",
+    "thumb": "neon-A.png"
+  },
+  {
+    "id": "copper",
+    "name": "SHORTWAVE / 短波",
+    "style": "复古工业 · 铜、琥珀与烟茶",
+    "desc": "古铜拉丝纹、蜜糖色透明体、机械刻度和短波频率版面。",
+    "colors": [
+      "#c58445",
+      "#e8bb83",
+      "#7a4427",
+      "#324f42"
+    ],
+    "accent": "#d9a559",
+    "bg": "#e7d7b5",
+    "file": "copper.c60.json",
+    "thumb": "copper-A.png"
+  },
+  {
+    "id": "glacier",
+    "name": "GLACIER / 冰川",
+    "style": "未来静谧 · 磨砂透明与铬",
+    "desc": "水晶般蓝白双色半透、冷银卷轴、极细冰裂等高线。",
+    "colors": [
+      "#c8f6ff",
+      "#9ed2e8",
+      "#456d96",
+      "#f4fbff"
+    ],
+    "accent": "#7bc6df",
+    "bg": "#e9f4f5",
+    "file": "glacier.c60.json",
+    "thumb": "glacier-A.png"
+  }
+]
